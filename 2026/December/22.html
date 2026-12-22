@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Current Affairs – 22 December 2026 | The Hindu Digest</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sea:#2E8B57; --sea2:#3CB371; --sea-l:#E6F5EC;
+  --sun:#FD5E53; --sun2:#FF8C42; --sun-l:#FFF0E8;
+  --dg:#0B4D2C; --dg2:#14663B;
+  --ink:#1d2a24; --muted:#5b6b63; --card:#ffffff; --bg:#F4FAF6; --line:#d6e9de;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+h1,h2,h3,h4{font-family:'Baloo 2',cursive;line-height:1.25}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--dg) 0%,var(--sea) 60%,var(--sun2) 130%);color:#fff;padding:34px 0 26px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(253,94,83,.55),rgba(253,94,83,0) 70%)}
+.hero .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.hero .pill{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:3px 12px;border-radius:30px;font-size:.8rem;font-weight:700}
+.hero h1{font-size:clamp(1.7rem,4.5vw,2.7rem);font-weight:800}
+.hero h1 span{color:#FFD7B5}
+.hero p{opacity:.95;max-width:720px;margin-top:6px}
+.datebox{display:inline-flex;align-items:center;gap:10px;margin-top:16px;background:#fff;color:var(--dg);padding:8px 16px;border-radius:12px;font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.datebox b{color:var(--sun)}
+
+/* NAV */
+nav.secnav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--sea);box-shadow:0 3px 10px rgba(0,0,0,.06)}
+nav.secnav .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav.secnav a{flex:0 0 auto;text-decoration:none;font-weight:800;font-size:.85rem;color:var(--dg);background:var(--sea-l);padding:6px 14px;border-radius:30px;border:1.5px solid var(--sea)}
+nav.secnav a:hover{background:var(--sun);color:#fff;border-color:var(--sun)}
+
+/* SECTIONS */
+section.block{padding:32px 0 8px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.sec-head .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;background:var(--sun);color:#fff;box-shadow:0 4px 12px rgba(253,94,83,.35)}
+.sec-head h2{font-size:1.75rem;color:var(--dg)}
+.sec-head small{display:block;color:var(--muted);font-family:'Nunito';font-size:.85rem;font-weight:700}
+
+/* QUICK */
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:18px}
+.quick div{background:#fff;border-left:5px solid var(--sun);border-radius:10px;padding:10px 12px;font-size:.9rem;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.quick b{color:var(--dg)}
+
+/* CARD */
+.card{background:var(--card);border-radius:18px;padding:20px 20px 16px;margin-bottom:20px;box-shadow:0 4px 16px rgba(11,77,44,.08);border-top:5px solid var(--sea)}
+.card.alt{border-top-color:var(--sun)}
+.card h3{font-size:1.32rem;color:var(--dg);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{font-size:.72rem;font-weight:800;padding:2px 10px;border-radius:20px;background:var(--sea-l);color:var(--dg);border:1px solid var(--sea2)}
+.chip.o{background:var(--sun-l);color:#b8361b;border-color:var(--sun2)}
+.chip.d{background:var(--dg);color:#fff;border-color:var(--dg)}
+.card p{margin-bottom:8px}
+.card ul{margin:6px 0 10px 20px}
+.card li{margin-bottom:4px}
+.card li::marker{color:var(--sun)}
+.num{color:var(--sun);font-weight:800}
+.box{border-radius:12px;padding:12px 14px;margin:10px 0}
+.box.exam{background:var(--sea-l);border:1.5px dashed var(--sea)}
+.box.exam h4{color:var(--sea);font-size:1rem;margin-bottom:4px}
+.box.static{background:var(--sun-l);border-left:5px solid var(--sun)}
+.box.static h4{color:#c2401f;font-size:1rem;margin-bottom:4px}
+
+/* FOCUS */
+.tools{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:16px 0 0;box-shadow:0 3px 12px rgba(11,77,44,.06)}
+.tools .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools .lbl{font-weight:800;color:var(--dg);font-family:'Baloo 2';margin-right:2px}
+.fbtn{font-family:'Nunito';font-weight:800;font-size:.85rem;border:2px solid var(--sea);background:var(--sea-l);color:var(--dg);border-radius:30px;padding:6px 14px;cursor:pointer}
+.fbtn.on{background:var(--dg);border-color:var(--dg);color:#fff}
+.tools .legend{font-size:.8rem;color:var(--muted);margin-top:8px}
+.tools .prog{font-size:.85rem;font-weight:800;color:var(--dg);margin-top:6px}
+.tools .bar{height:8px;border-radius:6px;background:var(--line);margin-top:4px;overflow:hidden}
+.tools .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sea),var(--sun));transition:width .3s}
+.tag{display:inline-block;font-size:.7rem;font-weight:800;padding:1px 8px;border-radius:20px;color:#fff;margin-right:6px;vertical-align:middle}
+.tag.u{background:#1d4ed8}.tag.a{background:var(--sun)}
+.focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:14px}
+.focus .col{background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 3px 12px rgba(11,77,44,.07)}
+.focus .col.up{border-top:5px solid #1d4ed8}
+.focus .col.ap{border-top:5px solid var(--sun)}
+.focus ol{margin:6px 0 0 20px}
+.focus li{margin-bottom:5px;font-size:.93rem}
+
+/* MCQ */
+.mcq{background:#fff;border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 3px 12px rgba(11,77,44,.08);border-left:6px solid var(--sea)}
+.mcq .qn{font-weight:800;color:var(--sun);font-family:'Baloo 2';font-size:1.05rem}
+.mcq .qt{font-weight:700;margin:4px 0 10px}
+.opt{display:block;width:100%;text-align:left;border:2px solid var(--line);background:#f9fdfb;border-radius:12px;padding:10px 14px;margin:7px 0;font-family:'Nunito';font-size:.95rem;font-weight:600;cursor:pointer;transition:.2s}
+.opt:hover:not(:disabled){border-color:var(--sea);background:var(--sea-l)}
+.opt.right{background:#d8f5e3;border-color:#1e9e55;color:#0b5a2e}
+.opt.wrong{background:#ffe1de;border-color:#e0362c;color:#9c1c14}
+.opt:disabled{cursor:default}
+.exp{display:none;margin-top:10px;background:var(--sun-l);border-left:5px solid var(--sun);border-radius:10px;padding:10px 12px;font-size:.92rem}
+.exp.show{display:block}
+.score{position:sticky;bottom:12px;margin:0 auto 18px;width:fit-content;background:var(--dg);color:#fff;padding:8px 20px;border-radius:30px;font-weight:800;box-shadow:0 6px 16px rgba(0,0,0,.25);z-index:40}
+.score b{color:#FFD7B5}
+.restart{display:block;margin:6px auto 0;border:none;cursor:pointer;background:var(--sun);color:#fff;font-weight:800;font-family:'Nunito';padding:8px 18px;border-radius:30px}
+
+.rev{display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-weight:800;font-size:.88rem;color:var(--dg);cursor:pointer}
+.rev input{width:18px;height:18px;accent-color:var(--sea)}
+.card.done{opacity:.72}
+
+/* Filter modes */
+body.m-upsc .appsc-only{display:none}
+body.m-appsc .upsc-only{display:none}
+
+footer{background:var(--dg);color:#d9f3e4;text-align:center;padding:26px 16px;margin-top:30px}
+footer b{color:#FFD7B5}
+@media(max-width:600px){.card{padding:16px 14px}.sec-head h2{font-size:1.4rem}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tagrow">
+      <span class="pill">UPSC</span>
+      <span class="pill">APPSC</span>
+      <span class="pill">TGPSC</span>
+      <span class="pill">Daily Digest</span>
+    </div>
+    <h1>The Hindu – <span>Current Affairs</span> Digest</h1>
+    <p>Exam-oriented analysis of today's newspaper: National, Andhra Pradesh, International, Economy, Environment &amp; S&amp;T, Editorials and Sports — with UPSC + APPSC focus and practice MCQs.</p>
+    <div class="datebox">📅 Tuesday, <b>22 December 2026</b> · Vijayawada Edition</div>
+  </div>
+</header>
+
+<nav class="secnav">
+  <div class="wrap">
+    <a href="#quick">⚡ Snapshot</a>
+    <a href="#focus">🎯 Exam Focus</a>
+    <a href="#national">🇮🇳 National</a>
+    <a href="#state">🏛️ A.P.</a>
+    <a href="#intl">🌍 International</a>
+    <a href="#economy">💹 Economy</a>
+    <a href="#science">🔬 Env &amp; S&amp;T</a>
+    <a href="#editorial">📝 Editorial</a>
+    <a href="#sports">🏏 Sports</a>
+    <a href="#mcq">❓ MCQs</a>
+  </div>
+</nav>
+
+<!-- ========== SNAPSHOT ========== -->
+<section class="block" id="quick">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">⚡</div>
+      <div>
+        <h2>Today in 60 Seconds</h2>
+        <small>Key one-liners from 22 December 2026</small>
+      </div>
+    </div>
+    <div class="quick">
+      <div><b>Parliament:</b> Winter Session Day-1 disrupted over tribal rights after Chhattisgarh Assembly storming.</div>
+      <div><b>Economy:</b> Core sector growth slows to 6-month low of <span class="num">4.55%</span> in November.</div>
+      <div><b>CLAT:</b> Consortium tells Delhi HC it will not proceed with CLAT-UG 2027 counselling.</div>
+      <div><b>A.P.:</b> Naidu says Amaravati Quantum Valley is being developed as major quantum hub.</div>
+      <div><b>A.P.:</b> HC to hear PIL against Google data centre on 21 January.</div>
+      <div><b>Crime:</b> 4 killed near Avanigadda as tipper rams autorickshaw; 8 killed in Delhi bus incident.</div>
+      <div><b>Politics:</b> Congress &amp; SP leaders hold positive talks to break U.P. alliance impasse.</div>
+      <div><b>Sports:</b> New Zealand shocks Australia, goes 1-0 up in Adelaide Test.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXAM FOCUS ========== -->
+<section class="block" id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">🎯</div>
+      <div>
+        <h2>Exam Focus</h2>
+        <small>Filter by exam &amp; track your revision</small>
+      </div>
+    </div>
+
+    <div class="tools">
+      <div class="row">
+        <span class="lbl">Show:</span>
+        <button class="fbtn on" data-m="all">All</button>
+        <button class="fbtn" data-m="upsc">UPSC only</button>
+        <button class="fbtn" data-m="appsc">APPSC / TGPSC</button>
+      </div>
+      <div class="legend">Blue tag = UPSC-heavy · Orange tag = APPSC/State focus</div>
+      <div class="prog" id="prog">Revised: 0 / 0 stories</div>
+      <div class="bar"><i id="progbar"></i></div>
+    </div>
+
+    <div class="focus">
+      <div class="col up">
+        <h3 style="color:#1d4ed8;margin-bottom:6px">UPSC Prelims / Mains Pointers</h3>
+        <ol>
+          <li>Core sector growth at 4.55% — eight core industries, base effect, crude oil 23rd consecutive contraction.</li>
+          <li>Winter Session disruptions — tribal rights, Fifth Schedule, PESA, Forest Rights Act context.</li>
+          <li>CLAT-UG answer-key dispute &amp; multi-High Court petitions → Supreme Court consolidation.</li>
+          <li>Quantum technology mission &amp; Amaravati Quantum Valley — National Quantum Mission linkages.</li>
+          <li>Google data centre in A.P. — data localisation, environmental clearances, land acquisition issues.</li>
+        </ol>
+      </div>
+      <div class="col ap">
+        <h3 style="color:var(--sun);margin-bottom:6px">APPSC / TGPSC One-liners</h3>
+        <ol>
+          <li>CM Naidu: Amaravati Quantum Valley being developed as major quantum technology hub.</li>
+          <li>A.P. High Court Division Bench to hear PIL against Google data centre on 21 Jan.</li>
+          <li>Four killed near Avanigadda (Krishna dist.) after tipper hits autorickshaw.</li>
+          <li>Maxivision Eye Hospitals 30th anniversary &amp; 100th facility virtual launch (Hyderabad).</li>
+          <li>Core sector slowdown has implications for A.P. industrial &amp; energy outlook.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NATIONAL ========== -->
+<section class="block" id="national">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">🇮🇳</div>
+      <div>
+        <h2>National</h2>
+        <small>Parliament, Polity &amp; Key Developments</small>
+      </div>
+    </div>
+
+    <article class="card" id="n-winter">
+      <div class="chips">
+        <span class="chip d">Parliament</span>
+        <span class="chip">Tribal Rights</span>
+        <span class="chip o">UPSC</span>
+      </div>
+      <h3><span class="tag u">UPSC</span> Winter Session Day-1: Disruptions over tribal rights</h3>
+      <p>The first day of the Winter Session saw disruptions in both Houses. Opposition members raised the issue of tribal rights, sparked by Adivasi protesters who stormed the Chhattisgarh Assembly last week.</p>
+      <ul>
+        <li>Lok Sabha adjourned once in the morning till 2 p.m. and again at 3 p.m.</li>
+        <li>External Affairs Minister S. Jaishankar made a statement on PM Modi’s recent four-nation visit.</li>
+        <li>Issue linked to Fifth Schedule, PESA Act and Forest Rights Act debates.</li>
+      </ul>
+      <div class="box exam">
+        <h4>Exam Angle</h4>
+        Link with constitutional provisions for Scheduled Areas, Governor’s special powers, and recent tribal mobilisation trends.
+      </div>
+    </article>
+
+    <article class="card alt" id="n-clat">
+      <div class="chips">
+        <span class="chip d">Judiciary</span>
+        <span class="chip">Education</span>
+        <span class="chip o">UPSC</span>
+      </div>
+      <h3><span class="tag u">UPSC</span> CLAT-UG 2027: Consortium pauses counselling</h3>
+      <p>The Consortium of National Law Universities told the Delhi High Court that it would <b>not proceed with counselling</b> for CLAT-UG 2027 amid alleged discrepancies in the answer key.</p>
+      <ul>
+        <li>Statement made before Justice Jasmeet Singh.</li>
+        <li>Petitions alleging irregularities filed in five different High Courts.</li>
+        <li>Consortium plans to move Supreme Court for consolidated hearing.</li>
+        <li>Matter listed for 7 January.</li>
+      </ul>
+      <div class="box static">
+        <h4>Key Fact</h4>
+        Final answer key &amp; results were released on 18 December; counselling stayed till judicial clarity.
+      </div>
+    </article>
+
+    <article class="card" id="n-congsp">
+      <div class="chips">
+        <span class="chip">Politics</span>
+        <span class="chip">Uttar Pradesh</span>
+      </div>
+      <h3>Congress–SP talks to break U.P. impasse</h3>
+      <p>Congress and Samajwadi Party leaders held “positive talks” aimed at resolving the alliance deadlock in Uttar Pradesh ahead of future electoral contests.</p>
+    </article>
+
+    <article class="card alt" id="n-delhi">
+      <div class="chips">
+        <span class="chip">Crime</span>
+        <span class="chip">Delhi</span>
+      </div>
+      <h3>8 killed as bus ploughs into pedestrians in Delhi</h3>
+      <p>A bus accident in Delhi left eight persons dead and several injured after the vehicle rammed into pedestrians.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ========== STATE (A.P.) ========== -->
+<section class="block" id="state">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">🏛️</div>
+      <div>
+        <h2>Andhra Pradesh &amp; Telangana</h2>
+        <small>State-specific developments for APPSC / TGPSC</small>
+      </div>
+    </div>
+
+    <article class="card" id="st-quantum">
+      <div class="chips">
+        <span class="chip d">A.P.</span>
+        <span class="chip o">APPSC</span>
+        <span class="chip">S&amp;T</span>
+      </div>
+      <h3><span class="tag a">APPSC</span> Quantum hub in the making at Amaravati: Naidu</h3>
+      <p>Chief Minister N. Chandrababu Naidu said that the <b>Amaravati Quantum Valley</b> is being developed as a major hub for quantum technology.</p>
+      <ul>
+        <li>Positioned as a key component of A.P.’s high-tech and deep-tech strategy.</li>
+        <li>Aligns with National Quantum Mission and future R&amp;D investments.</li>
+      </ul>
+      <div class="box exam">
+        <h4>APPSC Angle</h4>
+        Amaravati as knowledge &amp; technology capital; quantum computing ecosystem; investment promotion in deep-tech.
+      </div>
+    </article>
+
+    <article class="card alt" id="st-google">
+      <div class="chips">
+        <span class="chip d">A.P.</span>
+        <span class="chip o">APPSC</span>
+        <span class="chip">Judiciary</span>
+      </div>
+      <h3><span class="tag a">APPSC</span> HC to hear PIL against Google data centre on Jan 21</h3>
+      <p>A Division Bench of the Andhra Pradesh High Court will hear a Public Interest Litigation challenging the establishment of Google’s data centre on <b>21 January</b>.</p>
+      <div class="box static">
+        <h4>Watch Points</h4>
+        Environmental clearances, land allotment process, water &amp; power requirements, and data localisation concerns.
+      </div>
+    </article>
+
+    <article class="card" id="st-accident">
+      <div class="chips">
+        <span class="chip">Krishna Dist.</span>
+        <span class="chip o">APPSC</span>
+      </div>
+      <h3><span class="tag a">APPSC</span> Four killed after tipper rams autorickshaw near Avanigadda</h3>
+      <p>Four persons died and eight others were injured when a tipper hit an autorickshaw near Avanigadda in Krishna district around midnight on Sunday.</p>
+      <ul>
+        <li>Victims were natives of Nagayalanka mandal returning from Semi-Christmas celebrations.</li>
+        <li>Tipper driver allegedly inebriated and fled the scene.</li>
+        <li>Special teams formed under Avanigadda DSP R.R.V.S. Abhishek.</li>
+      </ul>
+    </article>
+
+    <article class="card alt" id="st-maxi">
+      <div class="chips">
+        <span class="chip">Hyderabad</span>
+        <span class="chip">Healthcare</span>
+      </div>
+      <h3>Maxivision Eye Hospitals marks 30 years &amp; 100th facility</h3>
+      <p>CM Naidu and other dignitaries presented a memento to actor Chiranjeevi during the 30th anniversary celebrations of Maxivision Eye Hospitals and the virtual launch of its 100th facility in Hyderabad.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ========== INTERNATIONAL ========== -->
+<section class="block" id="intl">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">🌍</div>
+      <div>
+        <h2>International</h2>
+        <small>Global developments of exam relevance</small>
+      </div>
+    </div>
+
+    <article class="card" id="int-pm">
+      <div class="chips">
+        <span class="chip d">Diplomacy</span>
+        <span class="chip o">UPSC</span>
+      </div>
+      <h3><span class="tag u">UPSC</span> Jaishankar briefs on PM’s four-nation visit</h3>
+      <p>External Affairs Minister S. Jaishankar made a statement in Parliament on Prime Minister Narendra Modi’s recent four-nation visit, outlining key outcomes and strategic engagements.</p>
+      <div class="box exam">
+        <h4>Exam Angle</h4>
+        Track bilateral outcomes, Indo-Pacific context, and any new defence/economic partnerships announced during the tour.
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== ECONOMY ========== -->
+<section class="block" id="economy">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">💹</div>
+      <div>
+        <h2>Economy</h2>
+        <small>Growth, industry &amp; key indicators</small>
+      </div>
+    </div>
+
+    <article class="card" id="eco-core">
+      <div class="chips">
+        <span class="chip d">Industry</span>
+        <span class="chip o">UPSC</span>
+        <span class="chip">Data</span>
+      </div>
+      <h3><span class="tag u">UPSC</span> Core sector growth falls to 6-month low of 4.55%</h3>
+      <p>Growth in India’s eight core industries slowed to a six-month low of <span class="num">4.55%</span> in November, mainly due to a waning base effect.</p>
+      <ul>
+        <li><b>Coal:</b> Growth slowed to 5.1% (from 23.05% in October).</li>
+        <li><b>Crude oil:</b> Contracted 4.3% — 23rd consecutive month of shrinkage.</li>
+        <li><b>Refinery products:</b> Growth accelerated to 5% (from 3.4%), supported by exports.</li>
+      </ul>
+      <div class="box exam">
+        <h4>UPSC Prelims Hook</h4>
+        Eight core industries: Coal, Crude Oil, Natural Gas, Refinery Products, Fertilizers, Steel, Cement, Electricity. They have a combined weight of ~40% in the Index of Industrial Production (IIP).
+      </div>
+      <div class="box static">
+        <h4>Why it matters</h4>
+        Core sector performance is a leading indicator of industrial activity and has implications for GDP growth estimates.
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== ENV & S&T ========== -->
+<section class="block" id="science">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">🔬</div>
+      <div>
+        <h2>Environment &amp; Science &amp; Technology</h2>
+        <small>Quantum, data centres &amp; green themes</small>
+      </div>
+    </div>
+
+    <article class="card" id="sci-quantum">
+      <div class="chips">
+        <span class="chip d">S&amp;T</span>
+        <span class="chip o">UPSC</span>
+        <span class="chip">A.P.</span>
+      </div>
+      <h3><span class="tag u">UPSC</span> Amaravati Quantum Valley — emerging deep-tech hub</h3>
+      <p>Andhra Pradesh is positioning Amaravati as a quantum technology hub under the broader vision of building a knowledge economy. The project has potential linkages with India’s National Quantum Mission.</p>
+      <div class="box exam">
+        <h4>Revision Points</h4>
+        National Quantum Mission, quantum computing vs classical computing, applications in cryptography, materials science and drug discovery.
+      </div>
+    </article>
+
+    <article class="card alt" id="sci-data">
+      <div class="chips">
+        <span class="chip">Data Centres</span>
+        <span class="chip">Environment</span>
+      </div>
+      <h3>Google data centre project under legal scrutiny</h3>
+      <p>The proposed Google data centre in Andhra Pradesh faces a PIL focusing on environmental and procedural aspects. Data centres are water- and power-intensive; their location decisions raise sustainability questions.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ========== EDITORIAL / ANALYSIS ========== -->
+<section class="block" id="editorial">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">📝</div>
+      <div>
+        <h2>Editorial &amp; Analysis Lens</h2>
+        <small>How to frame answers</small>
+      </div>
+    </div>
+
+    <article class="card" id="ed-core">
+      <h3>Core sector slowdown — structural or cyclical?</h3>
+      <p>The 4.55% reading reflects both a high base from the previous year and persistent weakness in crude oil. While refinery products showed resilience via exports, sustained contraction in oil production points to structural challenges in the upstream sector.</p>
+      <div class="box exam">
+        <h4>Mains Framework</h4>
+        Discuss base effect vs structural factors; link to energy security, import dependence, and the need for accelerated exploration &amp; alternative fuels.
+      </div>
+    </article>
+
+    <article class="card alt" id="ed-tribal">
+      <h3>Tribal rights &amp; democratic protest</h3>
+      <p>The Chhattisgarh Assembly incident and subsequent parliamentary disruptions highlight unresolved tensions around land, forest rights and development projects in Scheduled Areas. Balanced answers should cover constitutional safeguards as well as the limits of protest.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ========== SPORTS ========== -->
+<section class="block" id="sports">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">🏏</div>
+      <div>
+        <h2>Sports</h2>
+        <small>Key results</small>
+      </div>
+    </div>
+
+    <article class="card" id="sp-adelaide">
+      <div class="chips">
+        <span class="chip">Cricket</span>
+        <span class="chip">Test</span>
+      </div>
+      <h3>New Zealand shocks Australia, goes 1-0 up in Adelaide</h3>
+      <p>New Zealand defeated Australia in the Adelaide Test to take a 1-0 lead in the series — a major upset given Australia’s traditional strength at home.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ========== MCQs ========== -->
+<section class="block" id="mcq">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="ico">❓</div>
+      <div>
+        <h2>Practice MCQs</h2>
+        <small>20 questions based on today’s paper · Click to answer</small>
+      </div>
+    </div>
+    <div id="quizbox"></div>
+    <div class="score" id="scorebox" style="display:none">Score: <b id="sc">0</b> / <span id="tot">0</span>
+      <button class="restart" onclick="restartQuiz()">Restart Quiz</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Compiled from <b>The Hindu – Vijayawada City Edition</b> · 22 December 2026</p>
+    <p style="margin-top:6px;font-size:.9rem;opacity:.85">For personal exam revision only · UPSC · APPSC · TGPSC</p>
+  </div>
+</footer>
+
+<script>
+/* ========== QUIZ DATA ========== */
+var Q = [
+  {"q":"Core sector growth in November 2026 stood at which level?","o":["4.55%","6.2%","3.1%","5.8%"],"a":0,"e":"It was a six-month low of 4.55%."},
+  {"q":"How many consecutive months has the crude oil sector been contracting?","o":["12","18","23","9"],"a":2,"e":"23rd consecutive month of contraction."},
+  {"q":"Which sector saw growth accelerate to 5% in November, helped by exports?","o":["Coal","Steel","Refinery products","Cement"],"a":2,"e":"Refinery products growth rose from 3.4% to 5%."},
+  {"q":"The Winter Session of Parliament was disrupted primarily over which issue?","o":["Farm laws","Tribal rights","Unemployment data","Border tensions"],"a":1,"e":"Sparked by Adivasi protesters storming Chhattisgarh Assembly."},
+  {"q":"Which Minister made a statement on PM’s four-nation visit?","o":["Home Minister","External Affairs Minister","Finance Minister","Defence Minister"],"a":1,"e":"S. Jaishankar, External Affairs Minister."},
+  {"q":"The Consortium of NLUs told which court that it would not proceed with CLAT-UG 2027 counselling?","o":["Supreme Court","Delhi High Court","Bombay High Court","Madras High Court"],"a":1,"e":"Statement made before Justice Jasmeet Singh of Delhi HC."},
+  {"q":"CLAT-UG 2027 related petitions have been filed in how many High Courts?","o":["Two","Three","Five","Seven"],"a":2,"e":"Petitions in five different High Courts; move for SC consolidation."},
+  {"q":"When is the CLAT matter listed next in Delhi HC?","o":["7 January","15 January","21 January","31 December"],"a":0,"e":"Listed on 7 January."},
+  {"q":"Who said Amaravati Quantum Valley is being developed as a major quantum hub?","o":["Pawan Kalyan","N. Chandrababu Naidu","YS Jagan","Central Science Minister"],"a":1,"e":"Chief Minister N. Chandrababu Naidu."},
+  {"q":"A.P. High Court will hear the PIL against Google data centre on which date?","o":["7 January","15 January","21 January","28 January"],"a":2,"e":"Division Bench hearing fixed for 21 January."},
+  {"q":"Four persons were killed near which place after a tipper hit an autorickshaw?","o":["Vijayawada","Avanigadda","Guntur","Machilipatnam"],"a":1,"e":"Near Avanigadda in Krishna district."},
+  {"q":"The accident victims near Avanigadda belonged to which mandal?","o":["Movva","Nagayalanka","Koduru","Ghantasala"],"a":1,"e":"Natives of Nagayalanka mandal."},
+  {"q":"Eight core industries together account for roughly what share of IIP?","o":["25%","30%","40%","55%"],"a":2,"e":"Approximately 40% weight in the Index of Industrial Production."},
+  {"q":"Coal sector growth in November slowed to what percentage?","o":["5.1%","10.7%","23.05%","2.3%"],"a":0,"e":"Slowed to 5.1% from 23.05% in October."},
+  {"q":"New Zealand defeated which team to go 1-0 up in the Test series?","o":["England","India","Australia","South Africa"],"a":2,"e":"NZ shocked Australia in the Adelaide Test."},
+  {"q":"Congress and which party held talks to break the U.P. alliance impasse?","o":["BSP","SP","RLD","AAP"],"a":1,"e":"Congress and Samajwadi Party (SP)."},
+  {"q":"Maxivision Eye Hospitals launched its how-many-th facility?","o":["50th","75th","100th","150th"],"a":2,"e":"Virtual launch of its 100th facility."},
+  {"q":"Which constitutional schedule is most relevant to tribal areas and the recent protests?","o":["Fifth Schedule","Sixth Schedule","Seventh Schedule","Ninth Schedule"],"a":0,"e":"Fifth Schedule deals with administration of Scheduled Areas and Tribes."},
+  {"q":"The tipper driver in the Avanigadda accident was reportedly:","o":["Underage","Inebriated","Over-speeding only","Unlicensed"],"a":1,"e":"Police said the driver was reportedly inebriated."},
+  {"q":"Core sector growth of 4.55% is described as a:","o":["All-time low","Six-month low","Three-month high","Decade high"],"a":1,"e":"Six-month low."}
+];
+
+/* ========== QUIZ ENGINE ========== */
+var answered = 0, correct = 0;
+function shuffle(a){
+  for(var i=a.length-1;i>0;i--){
+    var j=Math.floor(Math.random()*(i+1));
+    var t=a[i];a[i]=a[j];a[j]=t;
+  }
+  return a;
+}
+function renderQuiz(){
+  var box=document.getElementById('quizbox');
+  box.innerHTML='';
+  answered=0; correct=0;
+  document.getElementById('scorebox').style.display='none';
+  Q.forEach(function(item,idx){
+    var div=document.createElement('div');
+    div.className='mcq';
+    div.innerHTML='<div class="qn">Q'+(idx+1)+'.</div><div class="qt">'+item.q+'</div>';
+    var opts=item.o.map(function(o,i){return {t:o,i:i};});
+    // keep order for statement-style; otherwise shuffle
+    if(item.q.indexOf('which of the following')===-1) shuffle(opts);
+    opts.forEach(function(op){
+      var btn=document.createElement('button');
+      btn.className='opt';
+      btn.textContent=op.t;
+      btn.onclick=function(){
+        if(btn.disabled) return;
+        var all=div.querySelectorAll('.opt');
+        all.forEach(function(b){b.disabled=true;});
+        answered++;
+        if(op.i===item.a){
+          btn.classList.add('right');
+          correct++;
+        }else{
+          btn.classList.add('wrong');
+          all[item.a]?all.forEach(function(b){if(b.textContent===item.o[item.a])b.classList.add('right');}):null;
+          // highlight correct
+          all.forEach(function(b){if(b.textContent===item.o[item.a])b.classList.add('right');});
+        }
+        var exp=document.createElement('div');
+        exp.className='exp show';
+        exp.innerHTML='<b>Explanation:</b> '+item.e;
+        div.appendChild(exp);
+        updateScore();
+      };
+      div.appendChild(btn);
+    });
+    box.appendChild(div);
+  });
+  document.getElementById('tot').textContent=Q.length;
+}
+function updateScore(){
+  var sb=document.getElementById('scorebox');
+  sb.style.display='block';
+  document.getElementById('sc').textContent=correct;
+}
+function restartQuiz(){renderQuiz();}
+renderQuiz();
+
+/* ========== REVISION + FILTER ========== */
+(function(){
+  var KEY='vib-hindu-22dec2026-rev', rev={};
+  try{rev=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){rev={};}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(rev));}catch(e){}}
+  var cards=[].slice.call(document.querySelectorAll('article.card[id]'));
+  function prog(){
+    var n=cards.filter(function(c){return rev[c.id];}).length;
+    document.getElementById('prog').textContent='Revised: '+n+' / '+cards.length+' stories';
+    document.getElementById('progbar').style.width=(cards.length?100*n/cards.length:0)+'%';
+  }
+  cards.forEach(function(c){
+    var l=document.createElement('label'); l.className='rev';
+    var cb=document.createElement('input'); cb.type='checkbox'; cb.checked=!!rev[c.id];
+    l.appendChild(cb); l.appendChild(document.createTextNode(' Mark as revised'));
+    c.appendChild(l); c.classList.toggle('done',cb.checked);
+    cb.onchange=function(){ if(cb.checked)rev[c.id]=1; else delete rev[c.id]; c.classList.toggle('done',cb.checked); save(); prog(); };
+  });
+  prog();
+  var btns=document.querySelectorAll('.fbtn');
+  function setMode(m){
+    document.body.classList.remove('m-all','m-upsc','m-appsc');
+    document.body.classList.add('m-'+m);
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-m')===m);});
+  }
+  btns.forEach(function(b){b.onclick=function(){setMode(b.getAttribute('data-m'));};});
+  setMode('all');
+})();
+</script>
+</body>
+</html>
